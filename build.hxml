@@ -1,0 +1,4 @@
+# Haxe build file for hxgit-server
+-main Main
+-cp src
+-neko server.n
